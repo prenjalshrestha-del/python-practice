@@ -37,4 +37,4 @@ elif user_score < computer_score:
     print("Sorry! You lost the game. Better luck next time!")
 else:
     print("It's a tie! Well played!")    
-print("Thank you for playing the Rock, Paper and Scissors game!")
+print("Thank you for playing see you again!")
